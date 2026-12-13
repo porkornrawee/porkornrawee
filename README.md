@@ -30,11 +30,11 @@
 
 ### 🎓 Experience & Research
 
--**Thamasat Hackathon SDGs** - Competition Organizer
+- **Thamasat Hackathon SDGs - Competition Organizer** (August 2025)
 - **Undergraduate Student Researcher — TONKIT Lab** (June 2026 – Present) 
-- **Teaching Assistant — NVIDIA Event, Thammasat University**
-- **Teaching Assistant — Amazon Quick AWS Event (with DAKOK)**
-- **Public Speaking & MC Skills — Faculty of Science and Technology, Thammasat University**
+- **Teaching Assistant — NVIDIA Event, Thammasat University** (June 2026)
+- **Teaching Assistant — Amazon Quick AWS Event (with DAKOK)** (August 2026)
+- **Public Speaking & MC Skills — Faculty of Science and Technology, Thammasat University** (August 2026 - Present)
 
 ---
 
